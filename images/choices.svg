@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" font-family="Arial, Helvetica, Liberation Sans, sans-serif" style="font-variant-numeric:lining-nums tabular-nums">
+<title>Two independent choices give four tilings</title>
+<desc>All four boards have a vertical turn at (4,2). Only the three cells at each bottom corner vary.</desc>
+<rect width="1080" height="330" rx="8" fill="#111b25"/>
+<text x="135" y="34" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">A</text>
+<rect x="24" y="191" width="26" height="54" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<rect x="52" y="219" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="80" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="108" y="219" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="164" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="192" y="219" width="54" height="26" rx="2" fill="#82bda9" fill-opacity="1" stroke="#101b24"/>
+<rect x="52" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="108" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="136" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="192" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="220" y="191" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="24" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="80" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="164" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="220" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="52" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="108" y="135" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="192" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="24" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="80" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="136" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="220" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="52" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="108" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="164" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="24" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="80" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="136" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="192" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<circle cx="135" cy="190" r="5" fill="#101b24" stroke="#edf3f7" stroke-width="1.5"/>
+<text x="135" y="279" text-anchor="middle" font-size="19" fill="#edf3f7" font-weight="700">Left strip   V</text>
+<text x="135" y="305" text-anchor="middle" font-size="19" fill="#b1c3cf" font-weight="400">Track 6   H</text>
+<text x="405" y="34" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">B</text>
+<rect x="294" y="219" width="54" height="26" rx="2" fill="#82bda9" fill-opacity="1" stroke="#101b24"/>
+<rect x="350" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="378" y="219" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="434" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="462" y="219" width="54" height="26" rx="2" fill="#82bda9" fill-opacity="1" stroke="#101b24"/>
+<rect x="294" y="191" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="322" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="378" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="406" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="462" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="490" y="191" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="294" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="350" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="434" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="490" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="322" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="378" y="135" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="462" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="294" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="350" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="406" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="490" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="322" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="378" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="434" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="294" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="350" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="406" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="462" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<circle cx="405" cy="190" r="5" fill="#101b24" stroke="#edf3f7" stroke-width="1.5"/>
+<text x="405" y="279" text-anchor="middle" font-size="19" fill="#edf3f7" font-weight="700">Left strip   H</text>
+<text x="405" y="305" text-anchor="middle" font-size="19" fill="#b1c3cf" font-weight="400">Track 6   H</text>
+<text x="675" y="34" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">C</text>
+<rect x="564" y="191" width="26" height="54" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<rect x="592" y="219" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="620" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="648" y="219" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="704" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="732" y="219" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="760" y="191" width="26" height="54" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<rect x="592" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="648" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="676" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="732" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="564" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="620" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="704" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="760" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="592" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="648" y="135" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="732" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="564" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="620" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="676" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="760" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="592" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="648" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="704" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="564" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="620" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="676" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="732" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<circle cx="675" cy="190" r="5" fill="#101b24" stroke="#edf3f7" stroke-width="1.5"/>
+<text x="675" y="279" text-anchor="middle" font-size="19" fill="#edf3f7" font-weight="700">Left strip   V</text>
+<text x="675" y="305" text-anchor="middle" font-size="19" fill="#b1c3cf" font-weight="400">Track 6   V</text>
+<text x="945" y="34" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">D</text>
+<rect x="834" y="219" width="54" height="26" rx="2" fill="#82bda9" fill-opacity="1" stroke="#101b24"/>
+<rect x="890" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="918" y="219" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="974" y="191" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1002" y="219" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="1030" y="191" width="26" height="54" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<rect x="834" y="191" width="26" height="26" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="862" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="918" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="946" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1002" y="163" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="834" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="890" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="974" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1030" y="135" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="862" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="918" y="135" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1002" y="107" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="834" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="890" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="946" y="107" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1030" y="79" width="26" height="54" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="862" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="918" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="974" y="79" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="834" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="890" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="946" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<rect x="1002" y="51" width="54" height="26" rx="2" fill="#536977" fill-opacity="1" stroke="#101b24"/>
+<circle cx="945" cy="190" r="5" fill="#101b24" stroke="#edf3f7" stroke-width="1.5"/>
+<text x="945" y="279" text-anchor="middle" font-size="19" fill="#edf3f7" font-weight="700">Left strip   H</text>
+<text x="945" y="305" text-anchor="middle" font-size="19" fill="#b1c3cf" font-weight="400">Track 6   V</text>
+</svg>

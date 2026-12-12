@@ -1,0 +1,18 @@
+# Local notes, source PDFs and unpublished material
+/local/
+/README.zh-CN.md
+
+# Lake dependencies and build products
+/.lake/
+/.build/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+/.venv/
+
+# Local editor or OS state
+.DS_Store
+Thumbs.db
+/.vscode/
+

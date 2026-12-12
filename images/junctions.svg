@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="256" viewBox="0 0 1080 256" role="img" font-family="Arial, Helvetica, Liberation Sans, sans-serif" style="font-variant-numeric:lining-nums tabular-nums">
+<title>The test at a single vertex</title>
+<desc>Four squares meet in the first board. One or two dominoes inside the block prevent this in the next two boards.</desc>
+<rect width="1080" height="256" rx="8" fill="#111b25"/>
+<rect x="107" y="98" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="181" y="98" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="107" y="24" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="181" y="24" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<circle cx="180" cy="97" r="9" fill="none" stroke="#101b24" stroke-width="3"/>
+<text x="180" y="205" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">0 pairs</text>
+<text x="180" y="233" text-anchor="middle" font-size="20" fill="#f69270" font-weight="400">Forbidden</text>
+<rect x="467" y="98" width="146" height="72" rx="2" fill="#82bda9" fill-opacity="1" stroke="#101b24"/>
+<rect x="467" y="24" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<rect x="541" y="24" width="72" height="72" rx="2" fill="#f69270" fill-opacity="1" stroke="#101b24"/>
+<circle cx="540" cy="97" r="9" fill="none" stroke="#101b24" stroke-width="3"/>
+<text x="540" y="205" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">1 pair</text>
+<text x="540" y="233" text-anchor="middle" font-size="20" fill="#b1c3cf" font-weight="400">Allowed</text>
+<rect x="827" y="24" width="72" height="146" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<rect x="901" y="24" width="72" height="146" rx="2" fill="#dfbe82" fill-opacity="1" stroke="#101b24"/>
+<circle cx="900" cy="97" r="9" fill="none" stroke="#101b24" stroke-width="3"/>
+<text x="900" y="205" text-anchor="middle" font-size="23" fill="#edf3f7" font-weight="700">2 pairs</text>
+<text x="900" y="233" text-anchor="middle" font-size="20" fill="#b1c3cf" font-weight="400">Allowed</text>
+</svg>
