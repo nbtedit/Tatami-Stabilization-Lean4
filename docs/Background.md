@@ -50,21 +50,25 @@ Artiom Alhazov, Kenichi Morita and Chuzo Iwamoto give a generating function for 
 
 Admissibility requires both sides to be odd, so $n$ is odd and $d$ is even. For odd $n\ge5$ and $c\ge n$, the formula in our notation is
 
-$$
-T(n,c,1)=[z^c]\frac{2z+4z^{n-2}+6z^n-4z^{2n-3}-8z^{2n-1}-4z^{2n+1}}
-{(1-z^{n-1}-z^{n+1})^2}.
-$$
+```math
+T(n,c,1)=[z^c]\frac{
+\begin{gathered}
+2z+4z^{n-2}+6z^n\\
+{}-4z^{2n-3}-8z^{2n-1}-4z^{2n+1}
+\end{gathered}
+}{(1-z^{n-1}-z^{n+1})^2}.
+```
 
 Set $c=n+d$. If $n>d+3$, then $c<2n-3$. Below degree $2n-3$ the reciprocal of the denominator contributes $1+2z^{n-1}+2z^{n+1}$. Multiplication gives the terms $10z^n+4z^{n+2}$ in the range $[n,2n-3)$, with terms outside this interval discarded. Consequently
 
-$$
+```math
 T(n,n+d,1)=
 \begin{cases}
 10 & d=0,\\
 4 & d=2,\\
 0 & d\ge4\text{ even}.
 \end{cases}
-$$
+```
 
 For even $d\ge2$, the preceding admissible height $n=d+3$ gives $c=2n-3$. At that degree the additional contribution is
 

@@ -30,7 +30,7 @@ python scripts/check_chapters.py
 |---|---|
 | [One turn](Tracks.md) and [two turns](Proof.md#step-4) | The $7\times8$ and $6\times7$ examples belong to sets of 50 and 58 tilings, respectively. The script checks the original gap directions and empty gaps in each diagram. |
 | [Adjacent heights](Count.md#step-6-3) | For each of $7\times8$ and $8\times9$, the script reconstructs every group from its corner data and compares the set of tilings with the enumerated set. The map $a\mapsto1-a$ preserves all 24 group sizes. |
-| [Fixed center $(7,3)$](Tracks.md#directions) | On the $11\times12$ rectangle, the vertical turn gives 16 tilings with four monomers. The horizontal turn gives four tilings with six monomers. |
+| [Fixed center](Tracks.md#directions) $(7,3)$ | On the $11\times12$ rectangle, the vertical turn gives 16 tilings with four monomers. The horizontal turn gives four tilings with six monomers. |
 
 For the two adjacent heights, ten groups have size one, eight have size two and six have size four. Thus $10+8\cdot2+6\cdot4=50$ at both heights.
 

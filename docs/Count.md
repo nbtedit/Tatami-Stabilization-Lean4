@@ -28,10 +28,13 @@ The four angle bisectors of the rectangle have equations $x-y=0,d$ and $x+y=w,n$
 
 As in [§3](Proof.md#step-3), let $h=1$ for HH and $h=0$ for VV. Put
 
-$$
-e=(u+v)\bmod2,\qquad s=(h+e)\bmod2,\qquad
-\alpha=(u-1+h)\bmod2 .
-$$
+```math
+\begin{aligned}
+e&=(u+v)\bmod2,\\
+s&=(h+e)\bmod2,\\
+\alpha&=(u-1+h)\bmod2.
+\end{aligned}
+```
 
 The center contributes $e$ monomers. Track indices before and after the turn have parity $\alpha$ and $1-\alpha$, respectively. Thus any given index is selected on at most one side.
 
@@ -64,19 +67,21 @@ Index these monomers by $r=A$. Since $\alpha\equiv a+1+s\pmod2$, the range is $1
 
 In each corner the monomers are indexed by the integers
 
-$$
-1\le r\le |c|,\qquad r\equiv c+j+[c<0]\pmod2. \tag{6}
-$$
+```math
+1\le r\le |c|,\qquad r\equiv c+j+[c \lt 0]\pmod2. \qquad\text{(6)}
+```
 
 Indeed, every ordinary monomer has a unique selected track. Tracks meeting the turn belong to opposite parities on its two sides. Tracks disjoint from the turn layer have odd length and fall into the disjoint ranges $t<0$ and $t\ge d$. Each listed track contributes one ordinary monomer, including a singleton. This accounts for all monomers except the possible one at the center.
 
 The indices in (6) run down by twos from $c-j$ for $c>0$, and from $-c-1+j$ for $c<0$. There are none for $c=0$. Set
 
-$$
-k_j(c)=\max(c-j,j-1-c),\qquad
-M_j(c)=\left\lceil k_j(c)/2\right\rceil,\qquad
-D_j(c)=\left\lfloor k_j(c)/2\right\rfloor.
-$$
+```math
+\begin{aligned}
+k_j(c)&=\max(c-j,j-1-c),\\
+M_j(c)&=\left\lceil k_j(c)/2\right\rceil,\\
+D_j(c)&=\left\lfloor k_j(c)/2\right\rfloor.
+\end{aligned}
+```
 
 The number of indices is $M_j(c)$, of which $D_j(c)$ exceed 1. Summing over the four corners, counted with multiplicity, gives the necessary condition
 
@@ -88,14 +93,14 @@ $$m=e+\sum M_j(c).$$
 
 <a id="formula" name="formula"></a>
 
-**Enumeration theorem.** *For $n\ge m+d+2$ the number of one-turn tilings is*
+**Enumeration theorem.** For $n\ge m+d+2$ the number of one-turn tilings is
 
-$$
+```math
 \boxed{\displaystyle
 T_1(n,n+d,m)=
-\sum_{\substack{a,b\in\mathbb Z,\ h\in\{0,1\}\\ e+\sum M_j(c)=m}}
-2^{\sum D_j(c)} .} \tag{7}
-$$
+\sum_{\substack{a,b\in\mathbb Z,\ h\in\lbrace 0,1\rbrace\\ e+\sum M_j(c)=m}}
+2^{\sum D_j(c)} .} \qquad\text{(7)}
+```
 
 Here $u=w-b$, $v=a$, $e=(u+v)\bmod2$, and the inner sums use the four pairs in §6.1.
 
@@ -109,18 +114,22 @@ $$
 
 Write $x=(u+v)/2$, $y=(u-v)/2$, $\xi=2x-w$ and $\eta=2y-n$. Applying the estimate to both pairs gives
 
-$$
-2(m-e+1)\ge |2a-d|+|2b-d|
-=|\xi-\eta|+|\xi+\eta|
-=2\max(|\xi|,|\eta|).
-$$
+```math
+\begin{aligned}
+2(m-e+1)&\ge |2a-d|+|2b-d|\\
+&=|\xi-\eta|+|\xi+\eta|\\
+&=2\max(|\xi|,|\eta|).
+\end{aligned}
+```
 
 Thus the turn lies in a square of side $m-e+1$ concentric with the rectangle. In particular $2x,2(w-x)\ge2d+1+e$ and $2y,2(n-y)\ge d+1+e$ since $n\ge m+d+2$. All four quantities have parity $e$. Rounding gives
 
-$$
-d+1+e/2\le x\le n-1-e/2,\qquad
-1+e/2\le y\le n-1-e/2. \tag{8}
-$$
+```math
+\begin{aligned}
+d+1+e/2&\le x\le n-1-e/2,\\
+1+e/2&\le y\le n-1-e/2.
+\end{aligned} \qquad\text{(8)}
+```
 
 These inequalities imply both the wall bounds of §1 and $d<u<2n$.
 
@@ -140,13 +149,13 @@ For $p\le |a|+1$ the gap precedes the turn, and all candidates have $\beta=[t\ge
 
 For $p\ge |a|+2$, one of $a-2,a-1$ and one of $a,a+1$ have the selected parity. Both lie in $[-p,p)$, and (3) assigns them different bits whether the gap precedes or follows the turn. Hence the gap is nonempty. We have proved
 
-$$
+```math
 c_p=0\quad\Longleftrightarrow\quad
 \begin{cases}
 p\le a & \text{if }p+\alpha\text{ is odd},\\
 p\le-a & \text{if }p+\alpha\text{ is even}.
 \end{cases}
-$$
+```
 
 Substitution of $\alpha\equiv a+1+s\pmod2$ identifies these empty gaps with the lower left indices $r=p$ in (6). An empty gap at $r=1$ isolates a single corner cell. For $r>1$, gap $r-2$ is also empty, and layers $r-1,r$ form an isolated strip across the occupied gap $r-1$. A half-turn replaces $p$ by $L-1-p$, $a$ by $d-a$, and $\alpha$ by $(d+\alpha)\bmod2$. It gives the upper right strips. Section 1 excludes empty gaps in the middle.
 

@@ -70,7 +70,7 @@ $$
 \left\lfloor\frac{m+\delta}{2}\right\rfloor=m,
 $$
 
-where $\delta=1$ implies that $m$ is even. The two-turn tiling contributes in addition to the $S_d(m)$ single-turn tilings. Hence $T(n,w,m)>S_d(m)$ at the preceding admissible height. Together with [stabilization at $N$](../Tatami/Final.lean), this proves the theorem. $\square$
+where $\delta=1$ implies that $m$ is even. The two-turn tiling contributes in addition to the $S_d(m)$ single-turn tilings. Hence $T(n,w,m)>S_d(m)$ at the preceding admissible height. Together with [stabilization](../Tatami/Final.lean) at $N$, this proves the theorem. $\square$
 
 The function `sharp` in [verify.py](../scripts/verify.py) implements the construction. [Separation.extremal_parameters](../Tatami/Separation.lean) verifies the center bounds, compatibility of the common tracks and the endpoint arithmetic in Lean.
 
@@ -78,6 +78,6 @@ The function `sharp` in [verify.py](../scripts/verify.py) implements the constru
 
 [Conjecture 3](../Challenge.lean) requires admissibility of the varying height but allows any positive reference height $N_0$. Its equality uses $T(N_0,N_0+d,m)$ on the right. The preceding strict inequality forces $N_0>n$ whenever admissible heights exist.
 
-For odd $d$ the next height is $N$. For even $d$, the intermediate height $N-1$ has the wrong area parity, hence count zero. It qualifies precisely when $S_d(m)=0$, or equivalently [when $m<d-2$](Existence.md). Thus the least positive reference height is $N-1$ in this case and $N$ in all other cases with admissible heights. For example, with $m=1,d=4$, the $7\times11$ rectangle has four tilings and every height from $8$ onwards has count zero. The first admissible stable height is $9$.
+For odd $d$ the next height is $N$. For even $d$, the intermediate height $N-1$ has the wrong area parity, hence count zero. By the [existence criterion](Existence.md), it qualifies precisely when $S_d(m)=0$, or equivalently when $m<d-2$. Thus the least positive reference height is $N-1$ in this case and $N$ in all other cases with admissible heights. For example, with $m=1,d=4$, the $7\times11$ rectangle has four tilings and every height from $8$ onwards has count zero. The first admissible stable height is $9$.
 
 If $d$ and $m$ are both odd, no height is admissible and every positive reference height satisfies the implication.

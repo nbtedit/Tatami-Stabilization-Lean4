@@ -34,7 +34,12 @@ The arrow at each cell recovers its partner uniquely. In Lean the arrow function
 
 A cell with center $(x,y)=(X-\tfrac12,Y-\tfrac12)$ has diagonal coordinates
 
-$$p=x+y=X+Y-1=i+j+1,\qquad q=x-y=X-Y=j-i.$$
+```math
+\begin{aligned}
+p&=x+y=X+Y-1=i+j+1,\\
+q&=x-y=X-Y=j-i.
+\end{aligned}
+```
 
 On layer $p$, read the cells in order of increasing $q$, from upper left to lower right. Each step increases $q$ by two. An arrow pointing right or down increases $q$ and receives the sign $+$. An arrow pointing left or up receives the sign $-$. A monomer receives $0$.
 

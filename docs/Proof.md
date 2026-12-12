@@ -26,9 +26,9 @@ The cells of **layer** $p$ lie on a descending diagonal. Read in increasing $q$,
 
 **Layer order.** Assign the sign $+$ to an arrow pointing right or down, $-$ to one pointing left or up, and $0$ to a monomer. Two consecutive cells in a layer are the upper left and lower right cells of a $2\times2$ block. A domino lies in that block precisely when the former cell has sign $+$ or the latter has sign $-$. Thus a negative sign forces every subsequent sign to be negative, and a positive sign forces every preceding sign to be positive. A zero admits only positive signs before it and negative signs after it. The tatami condition is therefore equivalent to the following order on each layer, with either run possibly empty.
 
-$$
-+\cdots+\quad(\text{optional }0)\quad-\cdots- . \tag{1}
-$$
+```math
++\cdots+\quad(\text{optional }0)\quad-\cdots- . \qquad\text{(1)}
+```
 
 All dominoes crossing a given gap have the same direction. Indeed, if an H and a V crossed it, the H would start to the left of the V by (1). Its rightward step either reaches the same cell as the V or ends strictly to its left. The first case violates the matching condition, the second gives a negative sign before a positive sign on the next layer.
 
@@ -38,18 +38,20 @@ All dominoes crossing a given gap have the same direction. Indeed, if an H and a
 
 **Turns.** A layer $u$ is a turn if gaps $u-1$ and $u$ are both nonempty and have the same direction. An HH turn has a run of right arrows followed by a run of left arrows. At a VV turn these are down and up arrows, respectively. Both runs are nonempty, with at most a monomer between them. Let $v$ be the midpoint of the $q$-coordinates of the last positive and first negative cells. The turn has center
 
-$$
+```math
 P=(x,y)=\left(\frac{u+v}{2},\,\frac{u-v}{2}\right),\qquad e=(u+v)\bmod2 .
-$$
+```
 
 For $e=0$ the two cells are consecutive and their dominoes form a $2\times2$ square. For $e=1$ the intervening cell is a monomer at $P$. These are the bidimer and vortex of [Erickson et al., Figs. 5–6](https://www.combinatorics.org/Volume_18/PDF/v18i1p109.pdf#page=5). In the first case the center is an interior grid vertex. In the second, the central cell has a diagonal neighbor on either side. Hence the distance from $P$ to each wall is at least $1+e/2$.
 
-**Normalization.** Let $c_p$ count the dominoes crossing gap $p$, and let $e_p\in\{0,1\}$ count the monomers on layer $p$. Counting its cells gives
+**Normalization.** Let $c_p$ count the dominoes crossing gap $p$, and let $e_p\in\lbrace 0,1\rbrace$ count the monomers on layer $p$. Counting its cells gives
 
-$$
-c_{p-1}+c_p=\ell_p-e_p,\qquad
-\ell_p=\min(p,n,L-p),\qquad c_0=c_{L-1}=0. \tag{2}
-$$
+```math
+\begin{gathered}
+c_{p-1}+c_p=\ell_p-e_p,\\
+\ell_p=\min(p,n,L-p),\qquad c_0=c_{L-1}=0.
+\end{gathered} \qquad\text{(2)}
+```
 
 Suppose $m<n-1$. Every gap $n-1\le p\le w$ is nonempty. To see this, put $C_0=0$ and $C_j=\ell_j-C_{j-1}$. Subtracting (2) yields
 
@@ -67,9 +69,9 @@ This normalization preserves all $c_p,e_p$ and all turns. The empty gaps locate 
 
 **Regions.** The turn layers $u_1<\cdots<u_k$ divide the normalized board into the regions
 
-$$
-p\le u_1,\qquad u_i\le p\le u_{i+1}\quad(1\le i<k),\qquad p\ge u_k .
-$$
+```math
+p\le u_1,\qquad u_i\le p\le u_{i+1}\quad(1\le i \lt k),\qquad p\ge u_k .
+```
 
 With no turns the board is a single region. Consecutive regions share a layer. Each gap belongs to exactly one region. Within each region the prescribed labels alternate. We call a cell off the turn layers *ordinary*.
 
@@ -79,7 +81,7 @@ With no turns the board is a single region. Consecutive regions share a layer. E
 
 For $t\in\mathbb Z$, the **track** of index $t$ consists of the cells on $q=t$ and $q=t+1$, in increasing order of $p$. Since $p+q$ is odd, successive steps go alternately right and up. Each cell lies on tracks $q-1$ and $q$. Thus the tracks of even index partition the board, as do the tracks of odd index. Restrict either partition to a region by intersecting its tracks with that region.
 
-**Lemma 1.** *The alternating gap labels of a region determine a unique choice of track parity. Each domino crossing a gap of the region lies on one of the selected tracks. On any such track segment containing an edge, the occupation of one edge determines the matching along the segment.*
+**Lemma 1.** The alternating gap labels of a region determine a unique choice of track parity. Each domino crossing a gap of the region lies on one of the selected tracks. On any such track segment containing an edge, the occupation of one edge determines the matching along the segment.
 
 **Proof.** Across gap $p$ a track steps right if $p+t$ is odd and up if it is even. Compatibility with H requires $t\equiv p-1\pmod2$, and compatibility with V requires $t\equiv p\pmod2$. Incrementing $p$ and exchanging H with V leave the required parity unchanged.
 
@@ -91,12 +93,12 @@ At an ordinary cell with adjacent gap labels HV, the possible partners are to th
 
 Take two consecutive candidate edges on a selected track. They are adjacent sides of a $2\times2$ block. Each of the other sides has the wrong direction for its gap. The tatami condition requires at least one of the candidate edges, and their common cell permits at most one. Hence consecutive occupation indicators satisfy $z_i+z_{i+1}=1$. Since horizontal and vertical edges alternate, the quantity
 
-$$
+```math
 \beta=\begin{cases}
 z_i & \text{on a horizontal edge},\\
 1-z_i & \text{on a vertical edge}
 \end{cases}
-$$
+```
 
 is constant along the segment. Thus $\beta=1$ selects the horizontal edges and $\beta=0$ the vertical ones. $\square$
 
@@ -130,11 +132,11 @@ $$
 
 The two regions share every cell of layer $u$. A single integer $v$ determines how this entire layer is divided between them.
 
-**Lemma 2.** *On the selected tracks, the bits on the incoming and outgoing edges of a turn, wherever those edges exist, are*
+**Lemma 2.** On the selected tracks, the bits on the incoming and outgoing edges of a turn, wherever those edges exist, are
 
-$$
-\boxed{\beta_{\rm in}=[t\ge v],\qquad \beta_{\rm out}=[t<v].} \tag{3}
-$$
+```math
+\boxed{\beta_{\mathrm{in}}=[t\ge v],\qquad \beta_{\mathrm{out}}=[t \lt v].} \qquad\text{(3)}
+```
 
 **Proof.** The layer signs and the common direction prescribe the following partners.
 
@@ -159,7 +161,7 @@ Place a monomer at each unmatched cell. A $2\times2$ block whose two gaps belong
 
 ## 4. Separation of consecutive turns
 
-**Lemma 3.** *Let $P_i=(x_i,y_i)$ be the centers of consecutive turns, with $u_1<u_2$. Then $x_2-x_1\ge n-1$.*
+**Lemma 3.** Let $P_i=(x_i,y_i)$ be the centers of consecutive turns, with $u_1<u_2$. Then $x_2-x_1\ge n-1$.
 
 A track spans the intervening region precisely when $A(t)\le u_1$ and $Z(t)\ge u_2$. These two conditions give the integer intervals
 
@@ -169,9 +171,9 @@ $$
 
 For each $t\in I\cap J$ of the selected parity, the outgoing bit at the first turn must equal the incoming bit at the second. Hence
 
-$$
-[t<v_1]=[t\ge v_2]. \tag{4}
-$$
+```math
+[t \lt v_1]=[t\ge v_2]. \qquad\text{(4)}
+```
 
 ![Two turns in a 6 by 7 rectangle and the interval test for tracks spanning the intervening region](../images/overlap.svg)
 
@@ -187,10 +189,12 @@ Suppose $v_1\le v_2$. Indices below $v_1$ or at least $v_2$ violate (4). If the 
 
 For the reverse order $v_2\le v_1$, the pairs $v_2-2,v_2-1$ and $v_1,v_1+1$ similarly force $-u_1\ge v_2-1$ and $2w-u_2-1\le v_1$. Together these give $2(y_2-y_1)=(u_2+v_1)-(u_1+v_2)\ge 2w-2$, impossible since $1\le y_i\le n-1$ and $n\le w$. Thus
 
-$$
-u_2\ge2n+v_1-1,\qquad v_2\ge u_1-1,\qquad
-x_2-x_1=\frac{(u_2+v_2)-(u_1+v_1)}2\ge n-1. \tag{5}
-$$
+```math
+\begin{gathered}
+u_2\ge2n+v_1-1,\qquad v_2\ge u_1-1,\\
+x_2-x_1=\frac{(u_2+v_2)-(u_1+v_1)}2\ge n-1.
+\end{gathered} \qquad\text{(5)}
+```
 
 $\square$
 
@@ -198,7 +202,7 @@ $\square$
 
 ## 5. The one-turn theorem
 
-**Proposition.** *If $n\ge m+d+4$, every tiling counted by $T(n,n+d,m)$ has exactly one turn.*
+**Proposition.** If $n\ge m+d+4$, every tiling counted by $T(n,n+d,m)$ has exactly one turn.
 
 **Proof.** Normalize the tiling as in §1. With no turn, a single track parity applies throughout. The two ranges $[-n,0)$ and $[d,w)$ each contain at least $\lfloor n/2\rfloor$ selected complete tracks of odd length. Each contributes a monomer, giving $m\ge2\lfloor n/2\rfloor\ge n-1$.
 
@@ -223,13 +227,13 @@ In the first row $A=-t>u_1$ and $Z=2n+t<2n-u_1<u_2$. Each selected track lies en
 
 The first two intervals are disjoint since $-u_1<v_1$, and the last two are disjoint by rotation. The first two have negative indices and the last two have indices at least $d$. Every monomer counted lies on an ordinary layer, where the selected track is unique. An integer interval $[a,b)$ contains at least $(b-a-1)/2$ integers of either parity, a bound that also holds when $b\le a$. Summing and applying (5) gives
 
-$$
+```math
 \begin{aligned}
 2m&\ge (n-u_1)-v_1+(u_2-w)+(v_2-d)-4\\
 &=(u_2+v_2)-(u_1+v_1)-2d-4\\
 &\ge2(n-d-3).
 \end{aligned}
-$$
+```
 
 This would require $m\ge n-d-3\ge m+1$. Hence exactly one turn remains. $\square$
 

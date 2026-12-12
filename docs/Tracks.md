@@ -92,13 +92,18 @@ for z in group:
 
 In the $11\times12$ rectangle, fix the center $P=(7,3)$ of the [bisector diagram](../images/bisectors.svg). Here $u=10$, $v=4$ and $(a,d-a,b,d-b)=(4,-3,2,-1)$. The center is a grid vertex, so $e=0$ and $s=h$. Changing the direction of the turn changes the parity selected at all four corners.
 
-| Turn | Lower left $r$ | Upper right $r$ | Lower right $r$ | Upper left $r$ | Monomers | Binary choices | Tilings |
-|---|---|---|---|---|---:|---:|---:|
-| VV | 4, 2 | 2 | 2 | — | 4 | 4 | 16 |
-| HH | 3, 1 | 3, 1 | 1 | 1 | 6 | 2 | 4 |
+| Turn direction | VV | HH |
+|---|---:|---:|
+| Lower left $r$ | 4, 2 | 3, 1 |
+| Upper right $r$ | 2 | 3, 1 |
+| Lower right $r$ | 2 | 1 |
+| Upper left $r$ | — | 1 |
+| Monomers | 4 | 6 |
+| Binary choices | 4 | 2 |
+| Tilings | 16 | 4 |
 
 For VV, the lower-left boundary condition and the turn prescribe opposite values of $\beta$ on tracks $0,1,2,3$. The incoming partition selects tracks 1 and 3, whose first cells lie on layers 2 and 4. The corresponding empty gaps isolate layers 1 and 2 as one strip of three cells, and layers 3 and 4 as a second strip of seven cells. Both strips admit either orientation.
 
-For HH, the incoming partition selects tracks 0 and 2, giving $r=1,3$ at the lower left. Every other corner also contributes $r=1$. Four of the six monomers thus occupy corner cells and have fixed positions. The two remaining monomers give four tilings. The two rows describe different values of $m$.
+For HH, the incoming partition selects tracks 0 and 2, giving $r=1,3$ at the lower left. Every other corner also contributes $r=1$. Four of the six monomers thus occupy corner cells and have fixed positions. The two remaining monomers give four tilings. The two columns describe different values of $m$.
 
 [Direct enumeration](../scripts/check_chapters.py) verifies both families. The Lean arguments for reading and reconstructing the tracks appear in [Tracks.lean](../Tatami/Tracks.lean) and [TrackBuild.lean](../Tatami/TrackBuild.lean). [Strips.lean](../Tatami/Strips.lean) identifies the reversible strips.

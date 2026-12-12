@@ -88,11 +88,11 @@ The lemma `overlap` equates the outgoing and incoming bits along a track spannin
 
 [`Phase.single_phase`](../Tatami/Phase.lean) applies `firstJump` successively to distinguish the following cases. Each inequality contradicts $n\ge m+d+4$.
 
-| Number of turns | Necessary condition | Source |
-|---|---|---|
-| Zero | $m\ge n-1$ | [`Bridge.no_turn`](../Tatami/Bridge.lean) |
-| At least three | $w\ge2n$ | [`Separation.three_require_double_width`](../Tatami/Separation.lean) |
-| Exactly two | $m\ge 2n-w-3=n-d-3$ | [`Separation.charged_lower`](../Tatami/Separation.lean), [`Bridge.two_turns`](../Tatami/Bridge.lean) |
+| Turns | Necessary condition and proof |
+|---|---|
+| Zero | $m\ge n-1$ by [`Bridge.no_turn`](../Tatami/Bridge.lean) |
+| At least three | $w\ge2n$ by [`Separation.three_require_double_width`](../Tatami/Separation.lean) |
+| Exactly two | $m\ge 2n-w-3=n-d-3$ by [`Separation.charged_lower`](../Tatami/Separation.lean) and [`Bridge.two_turns`](../Tatami/Bridge.lean) |
 
 In the first case the paper counts $2\lfloor n/2\rfloor$ forced monomers and uses the resulting lower bound $n-1$. In the last case `charged_lower` counts the union of four sets of track indices. The lemma `two_turns` proves that every such index labels an actual monomer. Each monomer has a single label.
 
