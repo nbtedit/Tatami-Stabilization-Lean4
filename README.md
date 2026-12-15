@@ -1,6 +1,6 @@
 # Stabilization of rectangular tatami tilings
 
-Author and maintainer: Suining Xiong (2301110058@pku.edu.cn).
+Author and maintainer: Suining Xiong (SXiong@pku.edu.cn).
 
 A tatami tiling covers a rectangular grid with dominoes and unit squares, called monomers, so that no four tiles meet at a point. Write $T(n,w,m)$ for the number of tilings of the $n\times w$ grid with exactly $m$ monomers, counting positions on the grid separately.
 
